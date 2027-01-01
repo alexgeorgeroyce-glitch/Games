@@ -1,0 +1,18 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+chemistry_set.glb triangles=1472 surfaces=2 textured=2 normals=2
+classic_laptop.glb triangles=1481 surfaces=2 textured=1 normals=1
+colony.glb triangles=8672 surfaces=4 textured=1 normals=1
+industrial_microscope.glb triangles=1474 surfaces=1 textured=1 normals=1
+industrial_storage_cart.glb triangles=2842 surfaces=1 textured=1 normals=1
+metal_office_desk.glb triangles=1482 surfaces=1 textured=1 normals=1
+metal_stool_01.glb triangles=1192 surfaces=1 textured=1 normals=1
+organism.glb triangles=10164 surfaces=4 textured=1 normals=1
+bones=21 clips=["Assimilate", "Emerge", "Idle", "Lunge", "Scuttle", "Settle"]
+portable_generator.glb triangles=3890 surfaces=2 textured=2 normals=2
+power_box_01.glb triangles=1479 surfaces=1 textured=1 normals=1
+researcher.glb triangles=9792 surfaces=6 textured=1 normals=1
+bones=23 clips=["Death", "Flinch", "Idle", "InfectionConversion", "InfectionDistress", "InfectionOnset", "InfectionProgression", "Jump", "PickUp", "Run", "Walk"]
+security_camera_01.glb triangles=1242 surfaces=2 textured=2 normals=2
+transport.glb triangles=7481 surfaces=11 textured=6 normals=2
+Godot asset checks: 13 models, 0 failures

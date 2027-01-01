@@ -1,0 +1,4 @@
+game/.godot/
+*.blend1
+__pycache__/
+*.tmp

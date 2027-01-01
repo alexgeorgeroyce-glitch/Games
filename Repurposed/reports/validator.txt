@@ -1,0 +1,13 @@
+chemistry_set.glb errors: 0 warnings: 0 
+classic_laptop.glb errors: 0 warnings: 1 MESH_PRIMITIVE_GENERATED_TANGENT_SPACE
+colony.glb errors: 0 warnings: 0 
+industrial_microscope.glb errors: 0 warnings: 0 
+industrial_storage_cart.glb errors: 0 warnings: 0 
+metal_office_desk.glb errors: 0 warnings: 1 MESH_PRIMITIVE_GENERATED_TANGENT_SPACE
+metal_stool_01.glb errors: 0 warnings: 0 
+organism.glb errors: 0 warnings: 1 NODE_SKINNED_MESH_NON_ROOT
+portable_generator.glb errors: 0 warnings: 0 
+power_box_01.glb errors: 0 warnings: 0 
+researcher.glb errors: 0 warnings: 1 NODE_SKINNED_MESH_NON_ROOT
+security_camera_01.glb errors: 0 warnings: 2 MESH_PRIMITIVE_GENERATED_TANGENT_SPACE
+transport.glb errors: 0 warnings: 2 MESH_PRIMITIVE_GENERATED_TANGENT_SPACE

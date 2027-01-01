@@ -1,0 +1,867 @@
+[
+  {
+    "file": "chemistry_set.glb",
+    "sha256": "de33c687fd1d812034b5da45c4ba10da7fd6d720b1a64adad995604646b35029",
+    "license": "CC0-1.0 inputs / project edits",
+    "source": "Poly Haven • https://polyhaven.com/a/chemistry_set",
+    "inputs": [
+      "chemistry_set/chemistry_set.bin",
+      "chemistry_set/chemistry_set_1k.gltf",
+      "chemistry_set/textures/chemistry_set_arm_1k.jpg",
+      "chemistry_set/textures/chemistry_set_diff_1k.jpg",
+      "chemistry_set/textures/chemistry_set_nor_gl_1k.jpg"
+    ],
+    "triangles": 1472,
+    "range": [
+      200,
+      1500
+    ],
+    "maps": {
+      "0 chemistry_set_nor_gl_1k": [
+        1024,
+        1024
+      ],
+      "1 chemistry_set_diff_1k": [
+        1024,
+        1024
+      ],
+      "2 chemistry_set_arm_1k": [
+        1024,
+        1024
+      ],
+      "3 chemistry_set_diff_1k": [
+        1024,
+        1024
+      ]
+    },
+    "materials": [
+      "chemistry_set_glass",
+      "chemistry_set"
+    ],
+    "joints": 0,
+    "clips": [],
+    "motion_source": null
+  },
+  {
+    "file": "classic_laptop.glb",
+    "sha256": "d8182121afe079ebc74f37084b57546ae164f7f7c337dc93503b4d44407083b1",
+    "license": "CC0-1.0 inputs / project edits",
+    "source": "Poly Haven • https://polyhaven.com/a/classic_laptop",
+    "inputs": [
+      "classic_laptop/classic_laptop.bin",
+      "classic_laptop/classic_laptop_1k.gltf",
+      "classic_laptop/textures/classic_laptop_arm_1k.jpg",
+      "classic_laptop/textures/classic_laptop_diff_1k.jpg",
+      "classic_laptop/textures/classic_laptop_nor_gl_1k.jpg"
+    ],
+    "triangles": 1481,
+    "range": [
+      200,
+      1500
+    ],
+    "maps": {
+      "0 classic_laptop_nor_gl_1k": [
+        1024,
+        1024
+      ],
+      "1 classic_laptop_diff_1k": [
+        1024,
+        1024
+      ],
+      "2 classic_laptop_arm_1k": [
+        1024,
+        1024
+      ]
+    },
+    "materials": [
+      "classic_laptop",
+      "classic_laptop_screen"
+    ],
+    "joints": 0,
+    "clips": [],
+    "motion_source": null
+  },
+  {
+    "file": "colony.glb",
+    "sha256": "ce4b3f5092d22a06d4b0e49e4cacec3c9faff0625ec97a09af5d8f13474ec70b",
+    "license": "Project original",
+    "source": "Original • Suture wall colony in production/growth.py",
+    "inputs": [],
+    "triangles": 8672,
+    "range": [
+      200,
+      10000
+    ],
+    "maps": {
+      "0 Raised capillaries": [
+        1024,
+        1024
+      ],
+      "1 Mantle": [
+        1024,
+        1024
+      ],
+      "2 Membrane ARM": [
+        1024,
+        1024
+      ]
+    },
+    "materials": [
+      "Vascular mantle",
+      "Opaline cuticle",
+      "Signal organs",
+      "Striae"
+    ],
+    "joints": 0,
+    "clips": [],
+    "motion_source": null
+  },
+  {
+    "file": "industrial_microscope.glb",
+    "sha256": "af99e282969982a97bf0fa4606c0f11f1ac37d44921b69dd73a6e639cd81936d",
+    "license": "CC0-1.0 inputs / project edits",
+    "source": "Poly Haven • https://polyhaven.com/a/industrial_microscope",
+    "inputs": [
+      "industrial_microscope/industrial_microscope.bin",
+      "industrial_microscope/industrial_microscope_1k.gltf",
+      "industrial_microscope/textures/industrial_microscope_arm_1k.jpg",
+      "industrial_microscope/textures/industrial_microscope_diff_1k.jpg",
+      "industrial_microscope/textures/industrial_microscope_nor_gl_1k.jpg"
+    ],
+    "triangles": 1474,
+    "range": [
+      200,
+      1500
+    ],
+    "maps": {
+      "0 industrial_microscope_nor_gl_1k": [
+        1024,
+        1024
+      ],
+      "1 industrial_microscope_diff_1k": [
+        1024,
+        1024
+      ],
+      "2 industrial_microscope_arm_1k": [
+        1024,
+        1024
+      ]
+    },
+    "materials": [
+      "industrial_microscope"
+    ],
+    "joints": 0,
+    "clips": [],
+    "motion_source": null
+  },
+  {
+    "file": "industrial_storage_cart.glb",
+    "sha256": "e5ff9c3982043df33e98ea2c5e68e8774933aad295ebd5f8bfbea422d3fc92a0",
+    "license": "CC0-1.0 inputs / project edits",
+    "source": "Poly Haven • https://polyhaven.com/a/industrial_storage_cart",
+    "inputs": [
+      "industrial_storage_cart/industrial_storage_cart.bin",
+      "industrial_storage_cart/industrial_storage_cart_1k.gltf",
+      "industrial_storage_cart/textures/industrial_storage_cart_arm_1k.jpg",
+      "industrial_storage_cart/textures/industrial_storage_cart_diff_1k.jpg",
+      "industrial_storage_cart/textures/industrial_storage_cart_nor_gl_1k.jpg"
+    ],
+    "triangles": 2842,
+    "range": [
+      200,
+      3000
+    ],
+    "maps": {
+      "0 industrial_storage_cart_nor_gl_1k": [
+        1024,
+        1024
+      ],
+      "1 industrial_storage_cart_diff_1k": [
+        1024,
+        1024
+      ],
+      "2 industrial_storage_cart_arm_1k": [
+        1024,
+        1024
+      ]
+    },
+    "materials": [
+      "industrial_storage_cart"
+    ],
+    "joints": 0,
+    "clips": [],
+    "motion_source": null
+  },
+  {
+    "file": "metal_office_desk.glb",
+    "sha256": "ed7f864c243c1f43f251e268fac53895082a1a96055f38b03932ec599f73f545",
+    "license": "CC0-1.0 inputs / project edits",
+    "source": "Poly Haven • https://polyhaven.com/a/metal_office_desk",
+    "inputs": [
+      "metal_office_desk/metal_office_desk.bin",
+      "metal_office_desk/metal_office_desk_1k.gltf",
+      "metal_office_desk/textures/metal_office_desk_arm_1k.jpg",
+      "metal_office_desk/textures/metal_office_desk_diff_1k.jpg",
+      "metal_office_desk/textures/metal_office_desk_nor_gl_1k.jpg"
+    ],
+    "triangles": 1482,
+    "range": [
+      200,
+      1500
+    ],
+    "maps": {
+      "0 metal_office_desk_nor_gl_1k": [
+        1024,
+        1024
+      ],
+      "1 metal_office_desk_diff_1k": [
+        1024,
+        1024
+      ],
+      "2 metal_office_desk_arm_1k": [
+        1024,
+        1024
+      ]
+    },
+    "materials": [
+      "metal_office_desk"
+    ],
+    "joints": 0,
+    "clips": [],
+    "motion_source": null
+  },
+  {
+    "file": "metal_stool_01.glb",
+    "sha256": "495bb6fcfc8f49cdbc9cf01ab14dbeeec879b98cea38a0e5de7302a87994ad87",
+    "license": "CC0-1.0 inputs / project edits",
+    "source": "Poly Haven • https://polyhaven.com/a/metal_stool_01",
+    "inputs": [
+      "metal_stool_01/metal_stool_01.bin",
+      "metal_stool_01/metal_stool_01_1k.gltf",
+      "metal_stool_01/textures/metal_stool_01_arm_1k.jpg",
+      "metal_stool_01/textures/metal_stool_01_diff_1k.jpg",
+      "metal_stool_01/textures/metal_stool_01_nor_gl_1k.jpg"
+    ],
+    "triangles": 1192,
+    "range": [
+      200,
+      1500
+    ],
+    "maps": {
+      "0 metal_stool_01_nor_gl_1k": [
+        1024,
+        1024
+      ],
+      "1 metal_stool_01_diff_1k": [
+        1024,
+        1024
+      ],
+      "2 metal_stool_01_arm_1k": [
+        1024,
+        1024
+      ]
+    },
+    "materials": [
+      "metal_stool_01"
+    ],
+    "joints": 0,
+    "clips": [],
+    "motion_source": null
+  },
+  {
+    "file": "organism.glb",
+    "sha256": "abe32ecd5ce5f7664bf7f7116f6863c6cbf91a0a6665d9cc416ab59ea7caa99b",
+    "license": "Project original",
+    "source": "Original • Suture, geometry, materials, rig and motion in production/organism.py",
+    "inputs": [],
+    "triangles": 10164,
+    "range": [
+      10000,
+      20000
+    ],
+    "maps": {
+      "0 Raised capillaries": [
+        1024,
+        1024
+      ],
+      "1 Mantle": [
+        1024,
+        1024
+      ],
+      "2 Membrane ARM": [
+        1024,
+        1024
+      ]
+    },
+    "materials": [
+      "Vascular mantle",
+      "Opaline cuticle",
+      "Obsidian",
+      "Signal organs"
+    ],
+    "joints": 21,
+    "clips": [
+      "Idle",
+      "Scuttle",
+      "Assimilate",
+      "Lunge",
+      "Emerge",
+      "Settle"
+    ],
+    "motion_source": null
+  },
+  {
+    "file": "portable_generator.glb",
+    "sha256": "605ddb3e2c74f396866acbbf7b62f88d586a5b1523ae6419f9df0b4acdaad606",
+    "license": "CC0-1.0 inputs / project edits",
+    "source": "Poly Haven • https://polyhaven.com/a/portable_generator",
+    "inputs": [
+      "portable_generator/portable_generator.bin",
+      "portable_generator/portable_generator_1k.gltf",
+      "portable_generator/textures/portable_generator_arm_1k.jpg",
+      "portable_generator/textures/portable_generator_diff_1k.jpg",
+      "portable_generator/textures/portable_generator_nor_gl_1k.jpg",
+      "portable_generator/textures/portable_generator_spec_1k.jpg"
+    ],
+    "triangles": 3890,
+    "range": [
+      200,
+      4000
+    ],
+    "maps": {
+      "0 portable_generator_spec_1k": [
+        1024,
+        1024
+      ],
+      "1 portable_generator_nor_gl_1k": [
+        1024,
+        1024
+      ],
+      "2 portable_generator_diff_1k": [
+        1024,
+        1024
+      ],
+      "3 portable_generator_arm_1k": [
+        1024,
+        1024
+      ],
+      "4 portable_generator_diff_1k": [
+        1024,
+        1024
+      ]
+    },
+    "materials": [
+      "portable_generator",
+      "portable_generator_glass"
+    ],
+    "joints": 0,
+    "clips": [],
+    "motion_source": null
+  },
+  {
+    "file": "power_box_01.glb",
+    "sha256": "a72de144671cc08b1aae781b83eeb3d18142a3996234854923aa5d97d1ac7aa2",
+    "license": "CC0-1.0 inputs / project edits",
+    "source": "Poly Haven • https://polyhaven.com/a/power_box_01",
+    "inputs": [
+      "power_box_01/power_box_01.bin",
+      "power_box_01/power_box_01_1k.gltf",
+      "power_box_01/textures/power_box_01_arm_1k.jpg",
+      "power_box_01/textures/power_box_01_diff_1k.jpg",
+      "power_box_01/textures/power_box_01_nor_gl_1k.jpg"
+    ],
+    "triangles": 1479,
+    "range": [
+      200,
+      1500
+    ],
+    "maps": {
+      "0 power_box_01_nor_gl_1k": [
+        1024,
+        1024
+      ],
+      "1 power_box_01_diff_1k": [
+        1024,
+        1024
+      ],
+      "2 power_box_01_arm_1k": [
+        1024,
+        1024
+      ]
+    },
+    "materials": [
+      "power_box_01"
+    ],
+    "joints": 0,
+    "clips": [],
+    "motion_source": null
+  },
+  {
+    "file": "researcher.glb",
+    "sha256": "2b63a6cce66774b8f7facee33ada90745dc2d46f62f7a38f1abe9cb235d81603",
+    "license": "CC0-1.0 inputs / project edits",
+    "source": "Quaternius • Ultimate Animated Character Pack, adapted suit and animation selection",
+    "inputs": [
+      "cotton_jersey/cotton_jersey_arm_1k.jpg",
+      "cotton_jersey/cotton_jersey_diff_1k.jpg",
+      "cotton_jersey/cotton_jersey_nor_gl_1k.jpg",
+      "originals/doc.glb"
+    ],
+    "triangles": 9792,
+    "range": [
+      5000,
+      10000
+    ],
+    "maps": {
+      "0 cotton_jersey_nor_gl": [
+        1024,
+        1025
+      ],
+      "1 cotton_jersey_diff": [
+        1024,
+        1025
+      ],
+      "2 cotton_jersey_arm": [
+        1024,
+        1025
+      ]
+    },
+    "materials": [
+      "Seals",
+      "Woven protective outer",
+      "Rescue orange",
+      "Ivory polymer",
+      "Smoked faceplate",
+      "Status"
+    ],
+    "joints": 23,
+    "clips": [
+      "Walk",
+      "Run",
+      "Flinch",
+      "PickUp",
+      "Jump",
+      "Idle",
+      "Death",
+      "InfectionOnset",
+      "InfectionProgression",
+      "InfectionDistress",
+      "InfectionConversion"
+    ],
+    "motion_source": "Quaternius UAL via KinemIQ v1.0 (CC0), Blender retarget and custom poses"
+  },
+  {
+    "file": "security_camera_01.glb",
+    "sha256": "5b712a218ac462ad00bebbd889da3ef79e51cd35dac505aa9a6c00126a7deff0",
+    "license": "CC0-1.0 inputs / project edits",
+    "source": "Poly Haven • https://polyhaven.com/a/security_camera_01",
+    "inputs": [
+      "security_camera_01/security_camera_01.bin",
+      "security_camera_01/security_camera_01_1k.gltf",
+      "security_camera_01/textures/security_camera_01_arm_1k.jpg",
+      "security_camera_01/textures/security_camera_01_diff_1k.jpg",
+      "security_camera_01/textures/security_camera_01_nor_gl_1k.jpg"
+    ],
+    "triangles": 1242,
+    "range": [
+      200,
+      1500
+    ],
+    "maps": {
+      "0 security_camera_01_nor_gl_1k": [
+        1024,
+        1024
+      ],
+      "1 security_camera_01_diff_1k": [
+        1024,
+        1024
+      ],
+      "2 security_camera_01_arm_1k": [
+        1024,
+        1024
+      ],
+      "3 security_camera_01_diff_1k": [
+        1024,
+        1024
+      ]
+    },
+    "materials": [
+      "security_camera_01",
+      "security_camera_01_glass"
+    ],
+    "joints": 0,
+    "clips": [],
+    "motion_source": null
+  },
+  {
+    "file": "transport.glb",
+    "sha256": "fdb4e53cf09bbc64d70191463e8047029a0660e64bd7df31126ecd75e30da1d0",
+    "license": "CC0-1.0 inputs / project edits",
+    "source": "Kenney • Car Kit 3.1, custom interior and refit",
+    "inputs": [
+      "concrete_slab_wall/concrete_slab_wall_arm_1k.jpg",
+      "concrete_slab_wall/concrete_slab_wall_diff_1k.jpg",
+      "concrete_slab_wall/concrete_slab_wall_nor_gl_1k.jpg",
+      "cotton_jersey/cotton_jersey_arm_1k.jpg",
+      "cotton_jersey/cotton_jersey_diff_1k.jpg",
+      "cotton_jersey/cotton_jersey_nor_gl_1k.jpg",
+      "originals/van.glb"
+    ],
+    "triangles": 7481,
+    "range": [
+      5000,
+      15000
+    ],
+    "maps": {
+      "0 colormap": [
+        512,
+        512
+      ],
+      "1 concrete_slab_wall_nor_gl": [
+        1024,
+        1024
+      ],
+      "2 concrete_slab_wall_diff": [
+        1024,
+        1024
+      ],
+      "3 concrete_slab_wall_arm": [
+        1024,
+        1024
+      ],
+      "4 cotton_jersey_nor_gl": [
+        1024,
+        1025
+      ],
+      "5 cotton_jersey_diff": [
+        1024,
+        1025
+      ],
+      "6 cotton_jersey_arm": [
+        1024,
+        1025
+      ]
+    },
+    "materials": [
+      "colormap",
+      "Bumper",
+      "Enamel",
+      "Glazing",
+      "Lamp",
+      "Brake light",
+      "Seats",
+      "Warning"
+    ],
+    "joints": 0,
+    "clips": [],
+    "motion_source": null
+  },
+  {
+    "file": "brown_mud_leaves_01_arm.jpg",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/brown_mud_leaves_01/brown_mud_leaves_01_arm_1k.jpg",
+    "license": "CC0-1.0",
+    "inputs": [
+      "brown_mud_leaves_01/brown_mud_leaves_01_arm_1k.jpg"
+    ],
+    "sha256": "136cbc6870e1d4d818f739af077b0c0700536b7eb4663c3b68bdb112d1940c82",
+    "resolution": [
+      1024,
+      1024
+    ],
+    "triangles": 0
+  },
+  {
+    "file": "brown_mud_leaves_01_diff.jpg",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/brown_mud_leaves_01/brown_mud_leaves_01_diff_1k.jpg",
+    "license": "CC0-1.0",
+    "inputs": [
+      "brown_mud_leaves_01/brown_mud_leaves_01_diff_1k.jpg"
+    ],
+    "sha256": "c598c555f13cd5328409fd5e2a45496a26e319e52299e3959042f1449c2f1b06",
+    "resolution": [
+      1024,
+      1024
+    ],
+    "triangles": 0
+  },
+  {
+    "file": "brown_mud_leaves_01_nor_gl.jpg",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/brown_mud_leaves_01/brown_mud_leaves_01_nor_gl_1k.jpg",
+    "license": "CC0-1.0",
+    "inputs": [
+      "brown_mud_leaves_01/brown_mud_leaves_01_nor_gl_1k.jpg"
+    ],
+    "sha256": "8dd5166ddcc293cefd331d491ce6b9162bc9202ddd999ac1e4141697560d38e0",
+    "resolution": [
+      1024,
+      1024
+    ],
+    "triangles": 0
+  },
+  {
+    "file": "coated_pine_arm.jpg",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/coated_pine/coated_pine_arm_1k.jpg",
+    "license": "CC0-1.0",
+    "inputs": [
+      "coated_pine/coated_pine_arm_1k.jpg"
+    ],
+    "sha256": "1df6001b7920389729415068ffe3ac473570f37be35ec628e895da2daa68d8f0",
+    "resolution": [
+      1024,
+      1024
+    ],
+    "triangles": 0
+  },
+  {
+    "file": "coated_pine_diff.jpg",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/coated_pine/coated_pine_diff_1k.jpg",
+    "license": "CC0-1.0",
+    "inputs": [
+      "coated_pine/coated_pine_diff_1k.jpg"
+    ],
+    "sha256": "afee7cfb2ec1716edc712f929cdb3d3dfbac5a0ba290e25943b4472a8144bbaf",
+    "resolution": [
+      1024,
+      1024
+    ],
+    "triangles": 0
+  },
+  {
+    "file": "coated_pine_nor_gl.jpg",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/coated_pine/coated_pine_nor_gl_1k.jpg",
+    "license": "CC0-1.0",
+    "inputs": [
+      "coated_pine/coated_pine_nor_gl_1k.jpg"
+    ],
+    "sha256": "91eb707d7b0dd44133502878f37ede93e6be23c2019e64df72dffe46f6985b3a",
+    "resolution": [
+      1024,
+      1024
+    ],
+    "triangles": 0
+  },
+  {
+    "file": "concrete_floor_worn_02_arm.jpg",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/concrete_floor_worn_02/concrete_floor_worn_02_arm_1k.jpg",
+    "license": "CC0-1.0",
+    "inputs": [
+      "concrete_floor_worn_02/concrete_floor_worn_02_arm_1k.jpg"
+    ],
+    "sha256": "5a4f5ca4f93c3c61d1ebf535af1f0300da8ae0138189639ff25b9dd99c5adb2b",
+    "resolution": [
+      1024,
+      1024
+    ],
+    "triangles": 0
+  },
+  {
+    "file": "concrete_floor_worn_02_diff.jpg",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/concrete_floor_worn_02/concrete_floor_worn_02_diff_1k.jpg",
+    "license": "CC0-1.0",
+    "inputs": [
+      "concrete_floor_worn_02/concrete_floor_worn_02_diff_1k.jpg"
+    ],
+    "sha256": "ff489f9196bb19d908981f4e9cde48f915a9860986b6718357c04e8a088bb744",
+    "resolution": [
+      1024,
+      1024
+    ],
+    "triangles": 0
+  },
+  {
+    "file": "concrete_floor_worn_02_nor_gl.jpg",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/concrete_floor_worn_02/concrete_floor_worn_02_nor_gl_1k.jpg",
+    "license": "CC0-1.0",
+    "inputs": [
+      "concrete_floor_worn_02/concrete_floor_worn_02_nor_gl_1k.jpg"
+    ],
+    "sha256": "9bfd5d33849043dc13d938b2901b51c2cfd03b4e9a87b52a629b86a8bdbe1dc7",
+    "resolution": [
+      1024,
+      1024
+    ],
+    "triangles": 0
+  },
+  {
+    "file": "concrete_slab_wall_arm.jpg",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/concrete_slab_wall/concrete_slab_wall_arm_1k.jpg",
+    "license": "CC0-1.0",
+    "inputs": [
+      "concrete_slab_wall/concrete_slab_wall_arm_1k.jpg"
+    ],
+    "sha256": "467deaf6c54f184dbf79441c51f543655dd1a4a6bc59289e7b1db297e5f8b062",
+    "resolution": [
+      1024,
+      1024
+    ],
+    "triangles": 0
+  },
+  {
+    "file": "concrete_slab_wall_diff.jpg",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/concrete_slab_wall/concrete_slab_wall_diff_1k.jpg",
+    "license": "CC0-1.0",
+    "inputs": [
+      "concrete_slab_wall/concrete_slab_wall_diff_1k.jpg"
+    ],
+    "sha256": "5eaccddc4c15dfcab06d6d7a79f1884bde76cf5eed9b892a188ec2acf373de72",
+    "resolution": [
+      1024,
+      1024
+    ],
+    "triangles": 0
+  },
+  {
+    "file": "concrete_slab_wall_nor_gl.jpg",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/concrete_slab_wall/concrete_slab_wall_nor_gl_1k.jpg",
+    "license": "CC0-1.0",
+    "inputs": [
+      "concrete_slab_wall/concrete_slab_wall_nor_gl_1k.jpg"
+    ],
+    "sha256": "7fdfe954fbff16da7888fe68b9b56ed1e0bb7e1d87c18ff4180e4073f74c71ba",
+    "resolution": [
+      1024,
+      1024
+    ],
+    "triangles": 0
+  },
+  {
+    "file": "cotton_jersey_arm.jpg",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/cotton_jersey/cotton_jersey_arm_1k.jpg",
+    "license": "CC0-1.0",
+    "inputs": [
+      "cotton_jersey/cotton_jersey_arm_1k.jpg"
+    ],
+    "sha256": "c3d38c2d862df80f0133f895bb7142978f097d69b4507374d5a8eafd6e088d71",
+    "resolution": [
+      1024,
+      1025
+    ],
+    "triangles": 0
+  },
+  {
+    "file": "cotton_jersey_diff.jpg",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/cotton_jersey/cotton_jersey_diff_1k.jpg",
+    "license": "CC0-1.0",
+    "inputs": [
+      "cotton_jersey/cotton_jersey_diff_1k.jpg"
+    ],
+    "sha256": "0f1b790e4087223275aaa6fdffdd46a556a26d2af72cd811acf72ba9c21ec1f6",
+    "resolution": [
+      1024,
+      1025
+    ],
+    "triangles": 0
+  },
+  {
+    "file": "cotton_jersey_nor_gl.jpg",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/cotton_jersey/cotton_jersey_nor_gl_1k.jpg",
+    "license": "CC0-1.0",
+    "inputs": [
+      "cotton_jersey/cotton_jersey_nor_gl_1k.jpg"
+    ],
+    "sha256": "9b79709806511b62567fb007ff61009c3b194bb0d0821fbaee3faf1b2bff0318",
+    "resolution": [
+      1024,
+      1025
+    ],
+    "triangles": 0
+  },
+  {
+    "file": "metal_plate_arm.jpg",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/metal_plate/metal_plate_arm_1k.jpg",
+    "license": "CC0-1.0",
+    "inputs": [
+      "metal_plate/metal_plate_arm_1k.jpg"
+    ],
+    "sha256": "fc4708b6700a2cc387654b693091dd0ac0cd1797ae803d75c894e62554fbef07",
+    "resolution": [
+      1024,
+      1024
+    ],
+    "triangles": 0
+  },
+  {
+    "file": "metal_plate_diff.jpg",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/metal_plate/metal_plate_diff_1k.jpg",
+    "license": "CC0-1.0",
+    "inputs": [
+      "metal_plate/metal_plate_diff_1k.jpg"
+    ],
+    "sha256": "c6b6739eac2c75ccc898e753d7833df24eafbdb9aa92fb6eabfb92abd1a680a5",
+    "resolution": [
+      1024,
+      1024
+    ],
+    "triangles": 0
+  },
+  {
+    "file": "metal_plate_nor_gl.jpg",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/metal_plate/metal_plate_nor_gl_1k.jpg",
+    "license": "CC0-1.0",
+    "inputs": [
+      "metal_plate/metal_plate_nor_gl_1k.jpg"
+    ],
+    "sha256": "994f851a84d52b51e97906021a1b7070ee6eac9a789fef041132268de47d8e6b",
+    "resolution": [
+      1024,
+      1024
+    ],
+    "triangles": 0
+  },
+  {
+    "file": "rusty_painted_metal_arm.jpg",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/rusty_painted_metal/rusty_painted_metal_arm_1k.jpg",
+    "license": "CC0-1.0",
+    "inputs": [
+      "rusty_painted_metal/rusty_painted_metal_arm_1k.jpg"
+    ],
+    "sha256": "cd3ef3750348bd8afa552ac41120310f740cd4bfd3c303d81e68e3100bdf7fdd",
+    "resolution": [
+      1024,
+      1024
+    ],
+    "triangles": 0
+  },
+  {
+    "file": "rusty_painted_metal_diff.jpg",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/rusty_painted_metal/rusty_painted_metal_diff_1k.jpg",
+    "license": "CC0-1.0",
+    "inputs": [
+      "rusty_painted_metal/rusty_painted_metal_diff_1k.jpg"
+    ],
+    "sha256": "b086937b45c3628116a838363364a29bd3c5d2542cff906ec1d92d681ee80e15",
+    "resolution": [
+      1024,
+      1024
+    ],
+    "triangles": 0
+  },
+  {
+    "file": "rusty_painted_metal_nor_gl.jpg",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/rusty_painted_metal/rusty_painted_metal_nor_gl_1k.jpg",
+    "license": "CC0-1.0",
+    "inputs": [
+      "rusty_painted_metal/rusty_painted_metal_nor_gl_1k.jpg"
+    ],
+    "sha256": "f3372e2f60517df2d0e02c1472eb24071d95182d771c30b7ecd8e1b5142768bb",
+    "resolution": [
+      1024,
+      1024
+    ],
+    "triangles": 0
+  },
+  {
+    "file": "warehouse.hdr",
+    "source": "https://polyhaven.com/a/empty_warehouse_01",
+    "license": "CC0-1.0",
+    "inputs": [
+      "originals/warehouse.hdr"
+    ],
+    "sha256": "9b3d611cadc32c3a0c7e084ce5611c0650293881c4a041e7fa13748fe0dc6451",
+    "resolution": [
+      1024,
+      512
+    ],
+    "triangles": 0
+  }
+]

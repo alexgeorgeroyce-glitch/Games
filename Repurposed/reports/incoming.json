@@ -1,0 +1,149 @@
+[
+  {
+    "file": "octo.ply",
+    "sha256": "760af4edc0dc96ac542459a9c892fe90e34627b88e4bb888661735834baf95e9",
+    "objects": [
+      {
+        "name": "octo",
+        "triangles": 35122,
+        "vertices": 17561,
+        "nonmanifold_edges": 0,
+        "tiny_faces": 0,
+        "uv_sets": 0,
+        "vertex_colors": 1,
+        "materials": []
+      }
+    ],
+    "bones": 0,
+    "images": {},
+    "actions": []
+  },
+  {
+    "file": "doc.glb",
+    "sha256": "b06dd35e4d4318514964dc121ac1795df9b53677ce1dbc8f0496f26f029938fc",
+    "objects": [
+      {
+        "name": "Body",
+        "triangles": 8530,
+        "vertices": 10924,
+        "nonmanifold_edges": 10922,
+        "tiny_faces": 0,
+        "uv_sets": 0,
+        "vertex_colors": 0,
+        "materials": [
+          "Hair",
+          "Face",
+          "Skin",
+          "Main",
+          "Black",
+          "Brown"
+        ]
+      },
+      {
+        "name": "Icosphere",
+        "triangles": 80,
+        "vertices": 42,
+        "nonmanifold_edges": 0,
+        "tiny_faces": 0,
+        "uv_sets": 1,
+        "vertex_colors": 0,
+        "materials": []
+      }
+    ],
+    "bones": 23,
+    "images": {},
+    "actions": [
+      "Death_CharacterArmature",
+      "Defeat_CharacterArmature",
+      "Idle_CharacterArmature",
+      "Jump_CharacterArmature",
+      "PickUp_CharacterArmature",
+      "Punch_CharacterArmature",
+      "RecieveHit_CharacterArmature",
+      "Roll_CharacterArmature",
+      "Run_Carry_CharacterArmature",
+      "Run_CharacterArmature",
+      "Shoot_OneHanded_CharacterArmature",
+      "SitDown_CharacterArmature",
+      "StandUp_CharacterArmature",
+      "SwordSlash_CharacterArmature",
+      "Victory_CharacterArmature",
+      "Walk_Carry_CharacterArmature",
+      "Walk_CharacterArmature"
+    ]
+  },
+  {
+    "file": "van.glb",
+    "sha256": "6a7c515b026c61fd8a2dabc62ef6c5e6759668657be217963296a606cea15001",
+    "objects": [
+      {
+        "name": "wheel-front-right",
+        "triangles": 332,
+        "vertices": 528,
+        "nonmanifold_edges": 528,
+        "tiny_faces": 0,
+        "uv_sets": 1,
+        "vertex_colors": 0,
+        "materials": [
+          "colormap"
+        ]
+      },
+      {
+        "name": "wheel-front-left",
+        "triangles": 332,
+        "vertices": 528,
+        "nonmanifold_edges": 528,
+        "tiny_faces": 0,
+        "uv_sets": 1,
+        "vertex_colors": 0,
+        "materials": [
+          "colormap"
+        ]
+      },
+      {
+        "name": "wheel-back-right",
+        "triangles": 332,
+        "vertices": 528,
+        "nonmanifold_edges": 528,
+        "tiny_faces": 0,
+        "uv_sets": 1,
+        "vertex_colors": 0,
+        "materials": [
+          "colormap"
+        ]
+      },
+      {
+        "name": "wheel-back-left",
+        "triangles": 332,
+        "vertices": 528,
+        "nonmanifold_edges": 528,
+        "tiny_faces": 0,
+        "uv_sets": 1,
+        "vertex_colors": 0,
+        "materials": [
+          "colormap"
+        ]
+      },
+      {
+        "name": "body",
+        "triangles": 754,
+        "vertices": 1138,
+        "nonmanifold_edges": 1136,
+        "tiny_faces": 5,
+        "uv_sets": 1,
+        "vertex_colors": 0,
+        "materials": [
+          "colormap"
+        ]
+      }
+    ],
+    "bones": 0,
+    "images": {
+      "colormap": [
+        512,
+        512
+      ]
+    },
+    "actions": []
+  }
+]

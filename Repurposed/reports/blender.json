@@ -1,0 +1,54 @@
+{
+  "chemistry_set.blend": {
+    "packed": 3,
+    "external": []
+  },
+  "classic_laptop.blend": {
+    "packed": 3,
+    "external": []
+  },
+  "colony.blend": {
+    "packed": 3,
+    "external": []
+  },
+  "industrial_microscope.blend": {
+    "packed": 3,
+    "external": []
+  },
+  "industrial_storage_cart.blend": {
+    "packed": 3,
+    "external": []
+  },
+  "metal_office_desk.blend": {
+    "packed": 3,
+    "external": []
+  },
+  "metal_stool_01.blend": {
+    "packed": 3,
+    "external": []
+  },
+  "organism.blend": {
+    "packed": 3,
+    "external": []
+  },
+  "portable_generator.blend": {
+    "packed": 4,
+    "external": []
+  },
+  "power_box_01.blend": {
+    "packed": 3,
+    "external": []
+  },
+  "researcher.blend": {
+    "packed": 3,
+    "external": []
+  },
+  "security_camera_01.blend": {
+    "packed": 3,
+    "external": []
+  },
+  "transport.blend": {
+    "packed": 7,
+    "external": []
+  }
+}

@@ -1,21 +1,9 @@
-# Repurposed — Windows x64
+# Repurposed for Windows
 
-Repurposed is a playable science-fiction horror escape game built with Godot 4.7.2. Choose the human researcher and restore power before driving out, or play as the Suture, absorb two hosts, and break through the loading bay.
+[Download Repurposed Phase 2 for Windows x64](https://github.com/alexgeorgeroyce-glitch/Games/raw/refs/heads/repurposed-phase-2/downloads/Repurposed-Phase-2-Windows-x64.zip)
 
-## Download
+Extract the entire ZIP, keep the EXE and PCK together, and run `Repurposed.exe`. Phase 2 adds staged infection, CC0 motion retargeted to the field suit, creature emergence, environmental contamination, and new positional sound effects. Both escape routes return.
 
-[Download Repurposed for Windows x64](Repurposed-Windows-x64.zip) (about 71 MB)
-
-Extract the ZIP and run `Repurposed.exe`. The executable has not yet been tested on native Windows or the Intel Iris Plus target laptop.
-
-## Controls
-
-- **WASD** move, drive, and steer
-- **Mouse** look around as the researcher
-- **E** interact, enter or exit the vehicle, or hold to absorb as the Suture
-- **Q** use the Suture's echo ability
-- **Shift / Ctrl** sprint / crouch as the researcher
-- **Space** jump on foot or brake in the vehicle
-- **F** toggle the suit lamp
-- **F5 / F9** save / load
-- **Esc** pause
+- [Phase 2 asset pipeline and service access](../Repurposed/PHASE-2.md)
+- [Controls and game instructions](../Repurposed/README.md)
+- [Original release branch](https://github.com/alexgeorgeroyce-glitch/Games/tree/repurposed-download/downloads)

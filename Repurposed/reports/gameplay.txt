@@ -1,0 +1,36 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+PASS launch
+PASS walk
+PASS NPC movement
+PASS closed shutter collision
+PASS grid restored
+PASS shutter opened
+PASS save session
+PASS restore state
+vehicle rest (-0.0, 0.431531, -16.01619) wheels 4 contacts 4
+PASS suspension
+PASS board
+PASS steering response
+Driving: (-0.028256, 0.432953, -20.11369) velocity (-0.021339, 0.0, -3.845715)
+PASS throttle
+Brake velocity (-0.000162, 0.000005, -0.029258)
+PASS braking
+PASS exit
+PASS human extraction
+PASS infection onset without reward
+PASS interrupted onset restores host
+PASS stagger before conversion 1
+PASS distress 1
+PASS visible emergence 1
+PASS capture 1
+PASS stagger before conversion 2
+PASS distress 2
+PASS visible emergence 2
+PASS capture 2
+PASS crew removal
+PASS evolution
+PASS seal breach
+PASS organism extraction
+PASS reserve timeout
+Session failures: 0

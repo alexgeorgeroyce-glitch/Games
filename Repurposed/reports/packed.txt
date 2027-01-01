@@ -1,0 +1,6 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+Pack loaded: 13 models, stage menu
+Loaded role false crew 4 wheels 4 door (0.0, 1.72, -9.0)
+Loaded role true crew 4 wheels 4 door (0.0, 1.72, -9.0)
+Pack smoke checks complete.
