@@ -2,7 +2,7 @@
 
 [Download the Windows x64 game](https://github.com/alexgeorgeroyce-glitch/Games/raw/refs/heads/repurposed-phase-3/downloads/Repurposed-Phase-3-Windows-x64.zip) · [Controls and field guide](PHASE-3.md)
 
-Extract the ZIP and run Repurposed.exe. Both A-17 escape routes now continue into the North Basin. Press M outside to track locations.
+Extract the ZIP and run Repurposed.exe alongside Repurposed.pck. This public edition uses CC0 motion. Both A-17 escape routes now continue into the North Basin. Press M outside to track locations.
 
 ---
 

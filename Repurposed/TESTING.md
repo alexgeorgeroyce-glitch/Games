@@ -1,6 +1,6 @@
 # Beyond Containment verification
 
-Godot 4.7.2 on Linux loaded the embedded game data from the Windows x64 executable. Both roles loaded. All 30 session assertions and 65 district assertions passed against that pack. The two source variants also passed the asset checks for 14 GLBs, including rigs, motion, materials, morph use in the district test and wheel nodes. The packaged build uses the user-supplied Mixamo conversions, with retargeted researcher GLB SHA-256 79821dbeeb3b687135a3c79bfc6363b78939de2f9f03608df84c4792c148cfa5.
+Godot 4.7.2 on Linux loaded the private embedded game data and the public Windows PCK. Both roles loaded. All 30 session assertions and 65 district assertions passed against both packs. The two source variants also passed the asset checks for 14 GLBs, including rigs, motion, materials, morph use in the district test and wheel nodes. The private packaged build uses the user-supplied Mixamo conversions, with retargeted researcher GLB SHA-256 79821dbeeb3b687135a3c79bfc6363b78939de2f9f03608df84c4792c148cfa5.
 
 The scripted checks include both extractions, closed shutter collision, vehicle contact, braking, acceleration, steering, conversion timing, interrupted contact, patrol motion, both lifts, generator sequence, chamber, growth, companions, relay, three switchboard lines, triage, four outcomes and saved world restoration. They reposition players at stations, solve circuits programmatically and simulate input. They do not verify a continuous manual playthrough, every route, or vehicle impacts at speed.
 
@@ -8,7 +8,9 @@ Captured the industrial hall, forest, water, lab and field atlas with software O
 
 Run tests/district.gd like tests/session.gd in the guide. For the embedded pack use godot --headless --fixed-fps 60 --main-pack /absolute/path/Repurposed.exe -s /absolute/path/to/game/tests/district.gd. The district test has its own save slot.
 
-ZIP SHA-256 `27cb7ebd490871376c2f38dd3e3929d30c83ba4d6642e0f1d77b682f9d63a8c3`
+Public ZIP SHA-256 `7f7d2f870947bc82d15f2707f397243828a28d88fe7128a73c041628682429ea`
+
+Private ZIP SHA-256 `27cb7ebd490871376c2f38dd3e3929d30c83ba4d6642e0f1d77b682f9d63a8c3`
 
 ## Previous build results
 

@@ -1,6 +1,6 @@
 # Repurposed • Beyond Containment
 
-Phase 3 extends both A-17 routes into the North Basin. Play offline. Unzip the Windows archive and run Repurposed.exe. The game data is embedded in the executable. The original and Phase 2 downloads live on their original branches.
+Phase 3 extends both A-17 routes into the North Basin. Play offline. Unzip the Windows archive and run Repurposed.exe. Keep Repurposed.pck next to Repurposed.exe. The original and Phase 2 downloads live on their original branches.
 
 ## A-17
 
@@ -36,7 +36,7 @@ Systems includes 70% and 100% rendering, master volume, key bindings and 2.8, 4.
 
 Open game/project.godot in Godot 4.7.2 Compatibility. Editable models are in blends/. See asset-manifest.json for measured triangle counts, texture sizes, hashes and origins of public meshes. The district fir uses the project's CC0 Poly Haven coated pine and brown mud leaves maps. production/district.py builds the fir. Run production/forms.py on the organism Blender file to reproduce its two morph targets. Six original dispatch conversations use FFmpeg Flite voices rms and slt via production/transmissions.py. Existing sound and score are retained.
 
-The Windows edition uses the user's supplied Mixamo Jogging Stumble, Injured Walk, Injured Stumble Idle and Falling Down motions retargeted in Blender to the 23-joint field suit. The release suit has 9,792 triangles. The finished game embeds the animations. Adobe Mixamo terms apply to those motions. See https://helpx.adobe.com/creative-cloud/faq/mixamo-faq.html. No raw FBX, Mixamo rig project or isolated retargeted clip is distributed. Public source uses the editable Phase 2 suit with Quaternius / KinemIQ v1.0 CC0 clips. The separate unverified zombie pack is excluded. The other project sources and licences are recorded in PIPELINE.md and PHASE-2.md. Higgsfield tools were unavailable in this session. No paid generation was used.
+The separate private Windows edition embeds the user's supplied Mixamo Jogging Stumble, Injured Walk, Injured Stumble Idle and Falling Down motions retargeted in Blender to the 23-joint field suit. The release suit has 9,792 triangles. The public Windows download and source use the CC0 motion set. Adobe Mixamo terms apply to those motions. See https://helpx.adobe.com/creative-cloud/faq/mixamo-faq.html. No raw FBX, Mixamo rig project or isolated retargeted clip is distributed. Public source uses the editable Phase 2 suit with Quaternius / KinemIQ v1.0 CC0 clips. The separate unverified zombie pack is excluded. The other project sources and licences are recorded in PIPELINE.md and PHASE-2.md. Higgsfield tools were unavailable in this session. No paid generation was used.
 
 ## Scope
 
