@@ -8,11 +8,14 @@ surfaces=root/'game/surfaces'
 sources=json.loads(Path(__file__).with_name('sources.json').read_text())
 credits={'colony':'Original • Suture wall colony in production/growth.py','researcher':'Quaternius • Ultimate Animated Character Pack, adapted suit and animation selection',
          'transport':'Kenney • Car Kit 3.1, custom interior and refit',
-         'organism':'Original • Suture, geometry, materials, rig and motion in production/organism.py'}
+         'fir':'Original • production/district.py with Poly Haven coated pine and brown mud leaves',
+         'organism':'Original • Suture rig, motion and morphs in production/organism.py and production/forms.py'}
 inputs={'colony':[],'transport':['originals/van.glb','cotton_jersey/','concrete_slab_wall/'],
         'researcher':['originals/doc.glb','cotton_jersey/'],'organism':[]}
 limits={'colony':(200,10000),'researcher':(5000,10000),'transport':(5000,15000),'organism':(10000,20000),
         'industrial_storage_cart':(200,3000),'portable_generator':(200,4000)}
+inputs['fir']=['coated_pine/','brown_mud_leaves_01/']
+limits['fir']=(200,2000)
 def urls(prefixes):
     return [s['path'] for s in sources if any(s['path'].startswith(p) for p in prefixes)]
 def sha(file):return hashlib.sha256(file.read_bytes()).hexdigest()
@@ -35,7 +38,8 @@ def glb(file):
     lo,hi=limits.get(file.stem,(200,1500))
     assert lo<=tris<=hi,(file,tris)
     materials=doc['materials']
-    assert any('normalTexture' in m and 'baseColorTexture' in m['pbrMetallicRoughness'] and 'metallicRoughnessTexture' in m['pbrMetallicRoughness'] for m in materials),file
+    assert any('normalTexture' in m and 'baseColorTexture' in m['pbrMetallicRoughness'] and
+               (file.stem=='fir' or 'metallicRoughnessTexture' in m['pbrMetallicRoughness']) for m in materials),file
     return dict(file=file.name,sha256=sha(file),license='Project original' if file.stem in ('organism','colony') else 'CC0-1.0 inputs / project edits',
                 source=credits.get(file.stem,'Poly Haven • https://polyhaven.com/a/'+file.stem),
                 inputs=urls(inputs.get(file.stem,[file.stem+'/'])),triangles=tris,range=[lo,hi],
@@ -44,7 +48,7 @@ def glb(file):
                 motion_source='Quaternius UAL via KinemIQ v1.0 (CC0), Blender retarget and custom poses'
                     if file.stem=='researcher' else None)
 assets=[glb(f) for f in sorted(models.glob('*.glb'))]
-assert len(assets)==13
+assert len(assets)==14
 for f in sorted(surfaces.iterdir()):
     if f.suffix not in ['.jpg','.hdr']:continue
     item=next(s for s in sources if s['sha256']==sha(f))

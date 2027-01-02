@@ -1,4 +1,7 @@
 extends CharacterBody3D
+var outside=false
+var investigate=null
+var hazard=null
 var site
 var avatar
 var anim
@@ -39,9 +42,10 @@ func sense(target,others,dt):
 				if not npc.gone and position.distance_to(npc.position)<4.8:npc.alert=maxf(npc.alert,2.6)
 
 func go(destination):
-	var a=Vector2i(round(position.x*2),round(position.z*2))
-	var b=Vector2i(destination*2)
-	if not site.grid.is_in_boundsv(a):return
+	var unit=1 if outside else 2
+	var a=Vector2i(round(position.x*unit),round(position.z*unit))
+	var b=Vector2i(destination*unit)
+	if not site.grid.is_in_boundsv(a) or not site.grid.is_in_boundsv(b):return
 	if site.grid.is_point_solid(a):
 		for d in [Vector2i.UP,Vector2i.DOWN,Vector2i.LEFT,Vector2i.RIGHT]:
 			if site.grid.is_in_boundsv(a+d) and not site.grid.is_point_solid(a+d):
@@ -54,15 +58,26 @@ func tick(dt,player,crew,mode,evacuate):
 	if gone:return
 	var last=state
 	if mode:sense(player,crew,dt)
+	elif outside:alert=maxf(0,alert-dt)
+	if alert<=0:hazard=null
 	state="flee" if alert>3 else ("hide" if alert>0 else ("evacuate" if evacuate else "patrol"))
+	if outside and state=="patrol" and investigate!=null:state="investigate"
 	timer-=dt
 	if last!=state or timer<=0:
 		if state=="flee":
 			var escape=route[0]
+			var source=hazard if hazard!=null else player.position
+			var danger=Vector2(source.x,source.z)
 			for p in route:
-				if p.distance_to(Vector2(player.position.x,player.position.z))>escape.distance_to(Vector2(player.position.x,player.position.z)):escape=p
+				if p.distance_to(danger)>escape.distance_to(danger):escape=p
 			go(escape)
 			timer=.84
+		elif state=="investigate":
+			go(Vector2(investigate.x,investigate.z))
+			timer=4
+		elif outside and state=="evacuate":
+			go(Vector2(0,-207))
+			timer=9
 		elif state=="evacuate":
 			if position.z> -7.4:go(Vector2(0,-8))
 			else:path=PackedVector2Array([Vector2(0,-11),Vector2(4,-14)])
@@ -73,8 +88,9 @@ func tick(dt,player,crew,mode,evacuate):
 		else:
 			cursor=(cursor+1)%route.size()
 			go(route[cursor])
-			timer=6
-	if position.z< -10.6:
+			timer=90 if outside else 6
+	if outside and state=="investigate" and (path.is_empty() or timer<.1):investigate=null
+	if (not outside and position.z< -10.6) or (outside and evacuate and position.distance_to(Vector3(0,0,-207))<2):
 		disappear()
 		return
 	var wish=Vector3.ZERO
@@ -89,6 +105,7 @@ func tick(dt,player,crew,mode,evacuate):
 		var gap=position-npc.position
 		if gap.length()<.83:walk+=gap.normalized()*(.83-gap.length())*3
 	velocity=Vector3(walk.x,-1,walk.z)
+	if outside and path.is_empty() and state=="patrol":timer=minf(timer,3.4)
 	move_and_slide()
 	var clip="Idle" if wish.length()<.25 else ("Run" if speed>2 else "Walk")
 	if clip!=anim.current_animation:anim.play(clip,.19)

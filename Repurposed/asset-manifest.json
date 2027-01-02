@@ -117,6 +117,50 @@
     "motion_source": null
   },
   {
+    "file": "fir.glb",
+    "sha256": "d8a05515f24bc715e7931bad8442e906462a0a9dae55b14336f7de0f205e0401",
+    "license": "CC0-1.0 inputs / project edits",
+    "source": "Original • production/district.py with Poly Haven coated pine and brown mud leaves",
+    "inputs": [
+      "brown_mud_leaves_01/brown_mud_leaves_01_arm_1k.jpg",
+      "brown_mud_leaves_01/brown_mud_leaves_01_diff_1k.jpg",
+      "brown_mud_leaves_01/brown_mud_leaves_01_nor_gl_1k.jpg",
+      "coated_pine/coated_pine_arm_1k.jpg",
+      "coated_pine/coated_pine_diff_1k.jpg",
+      "coated_pine/coated_pine_nor_gl_1k.jpg"
+    ],
+    "triangles": 1732,
+    "range": [
+      200,
+      2000
+    ],
+    "maps": {
+      "0 coated_pine_nor_gl": [
+        1024,
+        1024
+      ],
+      "1 coated_pine_diff": [
+        1024,
+        1024
+      ],
+      "2 brown_mud_leaves_01_nor_gl": [
+        1024,
+        1024
+      ],
+      "3 brown_mud_leaves_01_diff": [
+        1024,
+        1024
+      ]
+    },
+    "materials": [
+      "coated_pine",
+      "brown_mud_leaves_01"
+    ],
+    "joints": 0,
+    "clips": [],
+    "motion_source": null
+  },
+  {
     "file": "industrial_microscope.glb",
     "sha256": "af99e282969982a97bf0fa4606c0f11f1ac37d44921b69dd73a6e639cd81936d",
     "license": "CC0-1.0 inputs / project edits",
@@ -270,9 +314,9 @@
   },
   {
     "file": "organism.glb",
-    "sha256": "abe32ecd5ce5f7664bf7f7116f6863c6cbf91a0a6665d9cc416ab59ea7caa99b",
+    "sha256": "c25ea09cf063af243ce75e95577936b4382eb3aeff200361bc808b4d508b1945",
     "license": "Project original",
-    "source": "Original • Suture, geometry, materials, rig and motion in production/organism.py",
+    "source": "Original • Suture rig, motion and morphs in production/organism.py and production/forms.py",
     "inputs": [],
     "triangles": 10164,
     "range": [

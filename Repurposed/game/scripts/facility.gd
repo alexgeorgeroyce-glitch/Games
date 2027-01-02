@@ -2,6 +2,7 @@ extends Node3D
 # Layout in metres. Static collision and navigation use the same footprints.
 var resources:Dictionary
 var mats={}
+var barrier
 var door:StaticBody3D
 var lamps=[]
 var colonies=[]
@@ -214,7 +215,8 @@ func build(bank):
 		solid(Vector3(s*5.6,.82,8.21),Vector3(4,1.64,.72))
 		model("chemistry_set",Vector3(s*5.6,1.559,8.2))
 	for z in range(-27,-53,-3):box(Vector3(0,.01,z),Vector3(.15,.015,1.31),"yellow")
-	box(Vector3(0,4,-54),Vector3(16,8,.52),"teal",true)
+	barrier=solid(Vector3(0,4,-54),Vector3(16,8,.52))
+	box(Vector3.ZERO,Vector3(16,8,.52),"teal",false,barrier)
 	box(Vector3(0,4,-25),Vector3(6.8,.49,.46),"dark")
 	sign3("02    /    EXTRACTION",Vector3(0,4,-24.74),.38)
 	sign3("A  —  17",Vector3(-5,2.85,-8.76),.95,0,"e3dfc2")

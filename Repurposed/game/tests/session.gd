@@ -65,8 +65,8 @@ func run():
 	a.buttons.forward=true
 	for i in 510:
 		await physics_frame
-		if a.stage=="ended":break
-	verify(a.stage=="ended" and a.ui.mode=="won","human extraction")
+		if a.district:break
+	verify(a.stage=="play" and a.district!=null,"human extraction")
 	a.buttons.clear()
 	a.begin(true)
 	await ticks(16)
@@ -101,8 +101,8 @@ func run():
 	a.buttons.forward=true
 	for i in 575:
 		await physics_frame
-		if a.stage=="ended":break
-	verify(a.stage=="ended" and a.ui.mode=="won","organism extraction")
+		if a.district:break
+	verify(a.stage=="play" and a.district!=null,"organism extraction")
 	a.buttons.clear()
 	a.begin(false)
 	a.air=.02

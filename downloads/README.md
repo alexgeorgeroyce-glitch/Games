@@ -1,3 +1,11 @@
+# Repurposed • Phase 3 — Beyond Containment
+
+[Download the Windows x64 game](https://github.com/alexgeorgeroyce-glitch/Games/raw/refs/heads/repurposed-phase-3/downloads/Repurposed-Phase-3-Windows-x64.zip) · [Controls and field guide](../Repurposed/PHASE-3.md)
+
+Extract the ZIP and run Repurposed.exe. Both A-17 escape routes now continue into the North Basin. Press M outside to track locations.
+
+---
+
 # Repurposed for Windows
 
 [Download Repurposed Phase 2 for Windows x64](https://github.com/alexgeorgeroyce-glitch/Games/raw/refs/heads/repurposed-phase-2/downloads/Repurposed-Phase-2-Windows-x64.zip)

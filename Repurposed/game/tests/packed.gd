@@ -5,7 +5,7 @@ func test():
 	root.add_child(a)
 	while a.stage=="loading":await process_frame
 	print("Pack loaded: ",a.bank.size()," models, stage ",a.stage)
-	if a.bank.size()!=13 or a.stage!="menu":quit(1);return
+	if a.bank.size()!=14 or a.stage!="menu":quit(1);return
 	for role in [false,true]:
 		a.begin(role)
 		for i in 25:await physics_frame

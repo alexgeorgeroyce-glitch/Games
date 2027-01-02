@@ -7,6 +7,8 @@ const DISTRESS_END := 1.55
 const EMERGENCE_START := 2.06
 const CONVERSION_END := 2.77
 
+var mobile := false
+var rate := 1.0
 var host
 var elapsed := 0.0
 var contact := 0.0
@@ -62,7 +64,7 @@ func advance(dt, site, mix) -> bool:
 			phase = 1
 			react("progression", "InfectionProgression", "infection_distress", mix)
 		return false
-	elapsed += dt
+	elapsed += dt * rate
 	if elapsed >= PROGRESSION_END and phase == 1:
 		phase = 2
 		react("distress", "InfectionDistress", "", mix)
@@ -74,12 +76,15 @@ func advance(dt, site, mix) -> bool:
 		host.state = "emergence"
 		shell = site.model("organism", host.position, host.avatar.rotation.y)
 		shell_animation = shell.find_child("AnimationPlayer", true, false)
-		shell_animation.play("Emerge")
+		shell_animation.play("Emerge", .08, rate)
 		shell.scale = Vector3.ONE * .06
 		mix.effect("infection_impact", host.position, -4)
 	var reveal := smoothstep(EMERGENCE_START, CONVERSION_END, elapsed)
 	if shell:
-		shell.scale = Vector3(.64, .72 + .07 * sin(reveal * PI), .65) * maxf(.08, reveal)
+		var unfold := sin(reveal * PI)
+		shell.scale = Vector3(.64 + .18*unfold, .72 - .22*unfold, .65 + .11*unfold) * maxf(.08, reveal)
+		shell.rotation.z = unfold * .32 * cos(PI*reveal)
+		host.avatar.scale = Vector3(1.0 + .12*unfold, 1.0 - .53*reveal, 1.0 + .18*unfold)
 		shell.position.y = host.position.y + lerpf(.48, .025, reveal)
 	paint(lerpf(.28, 1.0, smoothstep(0.0, DISTRESS_END + .6, elapsed)), reveal)
 	if elapsed < CONVERSION_END:
@@ -89,6 +94,7 @@ func advance(dt, site, mix) -> bool:
 	shell_animation.play("Settle", .13)
 	mix.effect("infection_recovery", host.position, -9)
 	focus_light.queue_free()
+	if mobile:return true
 	# Leave a spent patch of tissue once the emerging form has settled.
 	var tween := shell.create_tween()
 	tween.tween_interval(.65)
@@ -97,7 +103,7 @@ func advance(dt, site, mix) -> bool:
 
 func react(state: String, clip: String, sound: String, mix):
 	host.state = state
-	host.anim.play(clip, .12)
+	host.anim.play(clip, .14, rate)
 	if sound != "":
 		mix.effect(sound, host.position + Vector3.UP * .72, -5)
 

@@ -59,6 +59,6 @@ func test():
 					check(moved>=2,file+" static "+clip)
 		item.free()
 		count+=1
-	check(count==13,"expected 13 assets")
+	check(count==14,"expected 14 assets")
 	print("Godot asset checks: ",count," models, ",errors," failures")
 	quit(int(errors>0))
